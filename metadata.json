@@ -1,0 +1,6 @@
+{
+  "name": "Student Dashboard Portal",
+  "description": "An interactive digital companion for high school students tracking grades, tuition, news and social communication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
